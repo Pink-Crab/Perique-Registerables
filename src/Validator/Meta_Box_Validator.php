@@ -77,9 +77,7 @@ class Meta_Box_Validator extends Abstract_Validator {
 	 */
 	protected function has_required_fields( Meta_Box $meta_box ): void {
 		foreach ( self::REQUIRED_FIELDS as $field ) {
-			if ( ! is_string( $meta_box->{$field} )
-			|| \mb_strlen( $meta_box->{$field} ) === 0
-			) {
+			if ( \mb_strlen( $meta_box->{$field} ) === 0 ) {
 				$this->add_error( sprintf( '%s is not set on %s Meta Box Model', $field, get_class( $meta_box ) ) );
 			}
 		}

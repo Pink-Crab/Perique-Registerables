@@ -168,42 +168,32 @@ $meta_box = Meta_Box::normal('my_meta_box_key_1')
   ->label('My First Meta_Box');
 ```
 
-### as_side(): Meta_Box
+### Meta_Box::side(string): Meta_Box
+> @param string $key  
 > @return Meta_Box
 
-Sets the [context](#context) as 'side'
+Creates a Meta Box with the [context](#context) of 'side'
 
 ```php
-$meta_box = new Meta_Box('my_meta_box_key_1');
-$meta_box->as_side(); 
-
-// Or using the static alternative
 $meta_box = Meta_Box::side('my_meta_box_key_1');
 ```
 
-### as_advanced(): Meta_Box
-> @return Meta_Box
+### Advanced context
 
-Sets the [context](#context) as 'advanced'
+There is no static constructor for the 'advanced' [context](#context), it is set using the property.
 
 ```php
 $meta_box = new Meta_Box('my_meta_box_key_1');
-$meta_box->as_advanced(); 
-
-// Or using the static alternative
-$meta_box = Meta_Box::advanced('my_meta_box_key_1');
+$meta_box->context = 'advanced';
 ``` 
 
-### as_normal(): Meta_Box
+### Meta_Box::normal(string): Meta_Box
+> @param string $key  
 > @return Meta_Box
 
-Sets the [context](#context) as 'normal'
+Creates a Meta Box with the [context](#context) of 'normal'
 
 ```php
-$meta_box = new Meta_Box('my_meta_box_key_1');
-$meta_box->as_normal();
-
-// Or using the static alternative
 $meta_box = Meta_Box::normal('my_meta_box_key_1');
 ``` 
 
@@ -229,11 +219,11 @@ $meta_box = Meta_Box::normal('my_meta_box_key_1')
 You can use the priority value to denote when the Meta_Box is loaded in context with the rest of the page. By default, this is passed as 'default' but can be 
 
 ```php
-Meta_Box::advanced('my_meta_box_key_1')
-  ->priority('high'); 
+$meta_box = Meta_Box::normal('my_meta_box_key_1');
+$meta_box->priority = 'high';
 ```
 
-### action(string, callable, ?int, ?int): Meta_Box
+### add_action(string, callable, int, int): Meta_Box
 > @param string   $hook   
 > @param callable $callback   
 > @param int|null $priority   
@@ -245,12 +235,12 @@ Multiple actions can be passed, allowing for granular control over your Meta_Box
 
 ```php
 // Inline
-Meta_Box::advanced('my_meta_box_key_1')
-  ->action(
+Meta_Box::normal('my_meta_box_key_1')
+  ->add_action(
     'post_updated', 
     function($id, $after_update, $before_update){
-      if( isset( $_POST['my_field'] ) {
-        update_post_meta($id, 'my_meta', sanitize_text_field($_POST['my_field'])
+      if( isset( $_POST['my_field'] ) ) {
+        update_post_meta($id, 'my_meta', sanitize_text_field($_POST['my_field']));
       }
     }, 
     10, 
