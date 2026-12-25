@@ -67,7 +67,7 @@ class Meta_Box {
 	/**
 	 * Screens to display meta box.
 	 *
-	 * @var array<int, string>
+	 * @var array<int, string|array<mixed>|\WP_Screen>
 	 * @required
 	 */
 	public array $screen = array();

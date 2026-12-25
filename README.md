@@ -10,17 +10,14 @@
 ![GitHub contributors](https://img.shields.io/github/contributors/Pink-Crab/Perique-Registerables?label=Contributors)
 ![GitHub issues](https://img.shields.io/github/issues-raw/Pink-Crab/Perique-Registerables)
 
-[![WP6.2 [PHP7.4-8.2] Tests](https://github.com/Pink-Crab/Perique-Registerables/actions/workflows/WP_6_2.yaml/badge.svg)](https://github.com/Pink-Crab/Perique-Registerables/actions/workflows/WP_6_2.yaml)
-[![WP6.3 [PHP7.4-8.2] Tests](https://github.com/Pink-Crab/Perique-Registerables/actions/workflows/WP_6_3.yaml/badge.svg)](https://github.com/Pink-Crab/Perique-Registerables/actions/workflows/WP_6_3.yaml)
-[![WP6.4 [PHP7.4-8.3] Tests](https://github.com/Pink-Crab/Perique-Registerables/actions/workflows/WP_6_4.yaml/badge.svg)](https://github.com/Pink-Crab/Perique-Registerables/actions/workflows/WP_6_4.yaml)
-[![WP6.5 [PHP7.4-8.3] Tests](https://github.com/Pink-Crab/Perique-Registerables/actions/workflows/WP_6_5.yaml/badge.svg)](https://github.com/Pink-Crab/Perique-Registerables/actions/workflows/WP_6_5.yaml)
-[![WP6.6 [PHP7.4-8.4] Tests](https://github.com/Pink-Crab/Perique-Registerables/actions/workflows/WP_6_6.yaml/badge.svg)](https://github.com/Pink-Crab/Perique-Registerables/actions/workflows/WP_6_6.yaml)
-[![WP6.7 [PHP7.4-8.4] Tests](https://github.com/Pink-Crab/Perique-Registerables/actions/workflows/WP_6_7.yaml/badge.svg)](https://github.com/Pink-Crab/Perique-Registerables/actions/workflows/WP_6_7.yaml)
+[![WP6.9 [PHP8.2-8.4] Tests](https://github.com/Pink-Crab/Perique-Registerables/actions/workflows/WP_6_9.yaml/badge.svg)](https://github.com/Pink-Crab/Perique-Registerables/actions/workflows/WP_6_9.yaml)
+[![WP7.0 [PHP8.2-8.4] Tests](https://github.com/Pink-Crab/Perique-Registerables/actions/workflows/WP_7_0.yaml/badge.svg)](https://github.com/Pink-Crab/Perique-Registerables/actions/workflows/WP_7_0.yaml)
+[![WP7.1 [PHP8.2-8.4] Tests](https://github.com/Pink-Crab/Perique-Registerables/actions/workflows/WP_7_1.yaml/badge.svg)](https://github.com/Pink-Crab/Perique-Registerables/actions/workflows/WP_7_1.yaml)
+[![WP7.2 [PHP8.2-8.4] Tests](https://github.com/Pink-Crab/Perique-Registerables/actions/workflows/WP_7_2.yaml/badge.svg)](https://github.com/Pink-Crab/Perique-Registerables/actions/workflows/WP_7_2.yaml)
 
 
 [![codecov](https://codecov.io/gh/Pink-Crab/Perique-Registerables/branch/master/graph/badge.svg?token=R3SB4WDL8Z)](https://codecov.io/gh/Pink-Crab/Perique-Registerables)
 [![Scrutinizer Code Quality](https://scrutinizer-ci.com/g/Pink-Crab/Perique-Registerables/badges/quality-score.png?b=master)](https://scrutinizer-ci.com/g/Pink-Crab/Perique-Registerables/?branch=master)
-[![Maintainability](https://api.codeclimate.com/v1/badges/19fd3d66720b0c94424d/maintainability)](https://codeclimate.com/github/Pink-Crab/Perique-Registerables/maintainability)
 
 A collection of Abstract Classes for creating common WordPress fixtures which need registering.
 
@@ -273,6 +270,7 @@ http://www.opensource.org/licenses/mit-license.html
 * For Perique 1.0.* - 1.2.* please use Registerables version 0.8.*  
 
 ## Change Log ##
+* 2.1.2 - Minimum PHP version is now 8.2. Tested against WP 6.9, 7.0, 7.1 & 7.2. Fixed a type error when a shared meta box uses a `WP_Screen` as its screen.
 * 2.1.1 - Fixed incorrect rewrite conversion in Post_Type definition to accept bool or array.
 * 2.1.0 - Added support for Perique 2.1.x, updated dev deps to WP6.7 and added in missing test suites.
 * 2.0.2 - Bumped dependencies and extended tests to cover WP 6.3 & 6.4
