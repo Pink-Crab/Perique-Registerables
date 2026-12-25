@@ -95,6 +95,7 @@ class Meta_Data_Registrar {
 		// Normalise rest schema model to array.
 		$meta = $this->normalise_rest_schema( $meta );
 
+		/* @phpstan-ignore argument.type (the args are built from the model) */
 		$result = register_meta( $meta->get_meta_type(), $meta->get_meta_key(), $meta->parse_args() );
 		if ( ! $result ) {
 			throw new \Exception(
