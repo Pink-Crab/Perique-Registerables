@@ -117,7 +117,7 @@ class My_CPT extends Post_Type {
 ```
 
 > **If your meta box has any level of complexity, it is recommended to create a separate service which handles this and inject it into the Post_Type class.**
-> 
+
 ```php
 /** The Meta Box Service */
 class Meta_Box_Service {
@@ -232,7 +232,7 @@ You can also define MetaData for [Post Types](docs/Post-Type.md#registering-meta
 
 ### Additional_Meta_Data_Controller
 
-To register standalone Meta_Data, you can use the `Additional_Meta_Data_Controller` which has a single method `meta_data(array $meta_data): array`. Like in the [example above](#meta-data), you add your Meta_Data instances to the array and return.
+To register standalone Meta_Data, you can use the `Additional_Meta_Data_Controller` which has a single method `meta_data(array $meta_data): array`. Like in the [example above](#metadata), you add your Meta_Data instances to the array and return.
 
 The class has an empty constructor, so you can easily inject dependencies in and make use of the `App_Config` meta options.
 
